@@ -1,0 +1,30 @@
+{
+  "name": "bottlecheck",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "description": "BottleCheck: bottle authentication for breweries. React front end and Vercel serverless API on Postgres (Neon).",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "node --test test/rules.test.js test/codes.test.js test/session.test.js",
+    "create-staff": "node scripts/create-staff.js",
+    "import-codes": "node scripts/import-codes.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "jsqr": "^1.4.0",
+    "pg": "^8.13.0",
+    "qrcode": "^1.5.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^8.4.0"
+  }
+}
